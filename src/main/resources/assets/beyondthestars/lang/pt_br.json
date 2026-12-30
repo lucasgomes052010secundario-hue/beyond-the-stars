@@ -1,0 +1,17 @@
+{
+  "itemGroup.beyondthestars": "Beyond The Stars",
+  "item.beyondthestars.pdd": "Dispositivo de Dados Pessoais (PDD)",
+  "item.beyondthestars.oxygen_canister": "Cilindro de Oxigênio",
+  "block.beyondthestars.cockpit_console": "Console de Cockpit",
+  "block.beyondthestars.thruster_chemical": "Propulsor Químico",
+  "block.beyondthestars.fuel_tank": "Tanque de Combustível",
+  "block.beyondthestars.gravity_generator": "Gerador de Gravidade",
+  "block.beyondthestars.o2_electrolyzer": "Eletrolisador de O2",
+  "block.beyondthestars.co2_scrubber": "Depurador de CO2",
+  "block.beyondthestars.co2_converter": "Conversor de CO2",
+  "block.beyondthestars.purge_pump": "Bomba de Purga",
+  "block.beyondthestars.heat_pump": "Bomba de Calor",
+  "block.beyondthestars.thermostat": "Termostato",
+  "block.beyondthestars.airlock_controller": "Controlador de Eclusa",
+  "block.beyondthestars.grow_light": "Luz de Cultivo"
+}
